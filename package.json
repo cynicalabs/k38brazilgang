@@ -1,0 +1,17 @@
+{
+  "name": "discord-robux-bot",
+  "version": "1.0.0",
+  "description": "Bot calculadora de Robux para Discord",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node --watch bot.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "discord.js": "^14.17.3",
+    "dotenv": "^16.5.0"
+  }
+}
